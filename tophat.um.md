@@ -34,11 +34,11 @@ Function, that calculates game's scaling.
 
 # exported variables
 
-# delta
+## delta
 This variable holds delta of last frame in ms.
 
 # other variables
-# start
+## start
 This variable holds the clock time, when current frame started
-# end
+## end
 This doesn't even need to exist
