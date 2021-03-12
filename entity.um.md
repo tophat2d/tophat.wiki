@@ -13,6 +13,11 @@ Main engine object
 
 # functions
 
+## mk
+`fn mk(p: polygon.poly, color: uint32, id: int32): ent`
+
+Entity constructor. If you set id to zero, it will be assigned randomly.
+
 ## draw
 `fn (e: ^ent) draw*(c: rectangle.rect)`
 
