@@ -12,6 +12,11 @@ Sleeps `t` number of milliseconds.
 
 Opens a window with specified title and setups drawing.
 
+## fn setwindowtitle
+`fn setwindowtitle*(title: str)`
+
+Sets title of the window to a given string.
+
 ## fn cycle
 `fn cycle*(w, h: ^int, bgcolor: uint32, cam: rectangle.rect)`
 
