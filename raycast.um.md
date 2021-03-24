@@ -1,4 +1,4 @@
-Library for raycasts like in godot. Still very experimental and not well tested. Please report bugs.
+Library for raycasts like in godot. Still **very experimental** and not well tested. Please report bugs.
 
 ## type ray
 
