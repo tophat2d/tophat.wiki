@@ -8,7 +8,7 @@ This is the main library. It is mainly used for the setup function and cycle fun
 Sleeps `t` number of milliseconds.
 
 ## fn setup
-`fn setup*(title: str)`
+`fn setup*(title: str, w, h: int32)`
 
 Opens a window with specified title and setups drawing.
 
