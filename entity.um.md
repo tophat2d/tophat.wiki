@@ -4,7 +4,7 @@ Library comprising of stuff around entities: main type of the engine. Entities a
 ```
 type ent* = struct {
   p: polygon.poly // polygon. it is used for collision and for drawing, if there is no image
-  image: ^uint32 // image used in rendering. not supported yet
+  image: image.img
   color: uint32 // color used for rendering if there is no image
   id: int32 // id, that is used for collisions
 }
