@@ -1,4 +1,4 @@
-Package with stuff around entities
+Library comprising of stuff around entities: main type of the engine. Entities allow for rendering and collisions.
 
 # entity type
 ```
