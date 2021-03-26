@@ -19,7 +19,7 @@ fn main() {
     if input.isjustpressed(input.KEY_ENTER) {
       s1.play()
     }
-    if input.isjustpressed(input.KEY_ENTER) {
+    if input.isjustpressed(input.KEY_ESCAPE) {
       s1.stop()
       s2.stop()
     }
