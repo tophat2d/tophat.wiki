@@ -41,3 +41,8 @@ Frees up image. Call this, when you are done with images.
 `fn (i: ^img) setasicon*()`
 
 Sets image as window icon.
+
+## fn draw
+`fn (i: ^img) draw*(x, y, rot: int32, scale: real)`
+
+Draws image onto the screen the same way all `rawdraw.um` functions do (not accounting for camera. Use entities to draw with camera).
