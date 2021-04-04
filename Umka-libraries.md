@@ -1,4 +1,4 @@
-This is a list of all usable umka libraries.
+This is a list of all usable umka libraries. Note: there are function and libraries not included here. That's because you aren't encouraged to use them. They either aren't complete, or shouldn't be called by the user.
 
 - [tophat.um](https://github.com/marekmaskarinec/tophat/wiki/tophat.um) - main engine library
 - [entity.um](https://github.com/marekmaskarinec/tophat/wiki/entity.um) - entity library
