@@ -23,8 +23,6 @@ fn main() {
       s2.stop()
     }
   }
-  s1.delete()
-  s2.delete()
 }
 ```
 ## type sound
