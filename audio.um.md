@@ -1,7 +1,7 @@
 Audio playing library.
 
 ## example:
-```
+```rust
 fn main() {
   tophat.setup("sound example", 500, 500)
   // some other stuff you want to do.
@@ -9,7 +9,6 @@ fn main() {
   s1 := audio.load("file.wav")
   s2 := audio.load("music.mp3")
   s2.looping(true)
-  sounds := []audio.sound{ s1, s2 }
 
   s2.play()
 
@@ -36,11 +35,6 @@ Basic sound type. Don't create by hand
 
 Loads sound from given path.
 
-## fn setsounds
-`fn setsound*(ss: []sound)`
-
-Sets, which sounds are active. You generally want to have all your sounds here.
-
 ## fn looping
 `fn (s: ^sound) looping*(l: bool)`
 
@@ -61,7 +55,3 @@ Stops the playing sound. Doesn't save progress.
 
 Sets volume of the sound.
 
-## fn del
-`fn (s: ^sound) del*()`
-
-Deletes the sound from memory.

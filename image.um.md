@@ -1,8 +1,8 @@
 Image library
 
 ## example:
-```
-// we create an entity, which we will tie the image to. note, that polygon is still created, as it serves a a way to handle collisions.
+```rust
+// we create an entity, which we will tie the image to. that polygon is still created, as it is used to handle collisions.
 p := polygon.mk(10, 10, []int32{0, 0, 10, 0, 10, 10, 0, 10})
 e := entity.mk(p, tophat.black + 0xff, 0)
 
@@ -16,6 +16,16 @@ e.image = img
 e2.image = img
 
 // your game
+
+for {
+	tophat.cycle(&w, &h, 0x000000ff, cam)
+
+	// we draw the entity as normal
+	e.draw(cam)
+
+	// you can also draw an image without binding it to an entity. mostly used for ui, since it doesn't accout for camera
+	img.draw(x, y, rotation, scale)
+}
 
 fn windowdestroy() {
   // freeing the image
@@ -46,3 +56,8 @@ Sets image as window icon.
 `fn (i: ^img) draw*(x, y, rot: int32, scale: real)`
 
 Draws image onto the screen the same way all `rawdraw.um` functions do (not accounting for camera. Use entities to draw with camera).
+
+## fn validate
+`fn (i: ^img) validate*(): bool`
+
+Checks, if the image is loaded correctly. Returns false, if not.
