@@ -1,7 +1,13 @@
-Library for raycasts like in godot. Still **very experimental** and not well tested. Please report bugs.
+Library for raycasts like in godot.
 
 ## type ray
-
+```go
+type ray = struct {
+	x: real // x position
+	y: real // y position
+	l: int32 // lenght of the raycast
+	r: real // rotation of the raycast
+}
 Ray structure. You can make it by hand, but please use the `mk` function.
 
 ## fn mk

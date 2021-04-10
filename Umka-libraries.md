@@ -8,3 +8,4 @@ This is a list of all usable umka libraries. Note: there are function and librar
 - [audio.um](https://github.com/marekmaskarinec/tophat/wiki/audio.um) - audio library
 - [rawdraw.um](https://github.com/marekmaskarinec/tophat/wiki/rawdraw.um) - drawing library
 - [misc.um](https://github.com/marekmaskarinec/tophat/wiki/misc.um) - misc library
+- [raycast.um](https://github.com/marekmaskarinec/tophat/wiki/raycast.um) - raycast library
