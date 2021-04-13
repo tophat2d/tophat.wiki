@@ -1,7 +1,7 @@
 Library comprising of stuff around entities: main type of the engine. Entities allow for rendering and collisions.
 
 # entity type
-```
+```go
 type ent* = struct {
   p: polygon.poly // polygon. it is used for collision and for drawing, if there is no image
   image: image.img
