@@ -7,7 +7,8 @@ type ray = struct {
 	y: real // y position
 	l: int32 // lenght of the raycast
 	r: real // rotation of the raycast
-}```
+}
+```
 Ray structure. You can make it by hand, but please use the `mk` function.
 
 ## fn mk
