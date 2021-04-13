@@ -1,7 +1,7 @@
 Library holding stuff around polygons.
 
 ## type poly
-```
+```go
 type poly = struct {
   x: int32 // x position
   y: int32 // y position
