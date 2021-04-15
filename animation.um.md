@@ -1,4 +1,4 @@
-Library holding all kinds of effects. Currently, it only supports animation, but soon it will also do particle effects and light cones.
+Module holding animation effect.
 
 ## type anim
 ```go
@@ -13,7 +13,7 @@ type anim = struct {
 }
 ```
 
-## fn mkanim
+## fn mk
 `fn mkanim*(px, py: int32, anm: []image.img, fps: int): anim`
 
 Makes animation struct
@@ -24,6 +24,6 @@ Makes animation struct
 Set's the zerotime of animation. You still have to call the handle function on it.
 
 ## fn handle
-`fn (a: ^anim) handle*(t: int): bool`
+`fn (a: ^anim) handle*(): bool`
 
 Handle function for animations. You **have to** call this, so the animation works. `t` is time in ms.
