@@ -6,7 +6,7 @@ To download and install tophat, follow these instructions.
 
 #### windows
 
-Download the windows zip from releases. Extract it and run the `install.bat` file. Then make a shortcut for `tophat-gui.exe`. That will be your main way of running games.
+Download the windows zip from releases. Extract it anywhere you like. This will be the main place containing all your projects. Something like gopath.
 
 #### linux
 
@@ -24,7 +24,7 @@ Navigate to the directory, where you want to have your project and use `tophat i
 
 #### windows
 
-Use the `open workspace` option to choose a new folder. The use the `init` option.
+Run the `init.bat` script and enter the name of your project.
 
 ## Running project
 
@@ -36,7 +36,7 @@ Use `tophat run` in the directory, your project is in.
 
 #### windows
 
-With workspace opened, use the run option. If you don't see it, that means, your workspace is not valid.
+In the folder, where your game is located, there is a file called `run.bat`. Just open it.
 
 ...
 
