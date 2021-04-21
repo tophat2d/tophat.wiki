@@ -1,4 +1,4 @@
-Tilemap library. Tilemaps are efficient way of drawing and getting collisions for a big tile based world. They are also easy to create by used (tilemap editor maybe coming).
+Tilemap library. Tilemaps are efficient way of drawing and getting collisions for a big tile based world. They are also easy to create (tilemap editor maybe coming).
 
 ## creating tilemap
 
@@ -6,7 +6,7 @@ Tilemaps are parsed from a csv string. Here is an example
 
 ```json
 tophat tilemap,x position,y position,cell size,scaling option
-true,false,true,true // this line specifies, what tiles have colision
+true,false // this line specifies, what tiles have colision
 0,1,1,0
 1,1,1,1
 1,1,1,1
