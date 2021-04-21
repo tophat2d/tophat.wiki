@@ -7,9 +7,9 @@ Tilemaps are parsed from a csv string. Here is an example
 ```json
 tophat tilemap,x position,y position,cell size,scaling option
 true,false // this line specifies, what tiles have colision
-0,1,1,0
-1,1,1,1
-1,1,1,1
+0,1,1,0 // the data itself. The number means, which image from the ones you pass it will draw. 0 means, that it won't draw anything. Because of that, you have to increment indexes by one.
+2,2,2,2
+2,2,2,2
 0,1,1,0
 ```
 
