@@ -12,7 +12,7 @@ ui.main = mainbox
 // in loop
 
 ui.handle(cam.w, cam.h)
-
+```
 
 ## consts
 
