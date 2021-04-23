@@ -23,6 +23,7 @@ ui.handle(cam.w, cam.h)
 `BOT` - used for text alignment ot bottom/right
 
 `CENTER` - used for image scaling. This will not resize it at all.
+
 `SCALE`  - used for image scaling. This will resize it, but not deform.
 
 ## type element
