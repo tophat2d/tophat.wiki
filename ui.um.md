@@ -80,17 +80,17 @@ type button* = struct {
 	toggled: bool
 	pressed: bool
 	justpressed: bool
-	clickfunc: bool
+	justreleased: bool
 
 	padding, dimensions: rectangle.rect
 	span: int
 
-	onpress, onjustpress: fn()
+	onpress, onjustpress, onrelease: fn()
 	ontoggle: fn(toggled: bool)
 }
 ```
 
-Button element. You can either hook up callbacks or use the pressed, justpressed and toggled fields.
+Button element. You can either hook up callbacks or use the pressed, justpressed, justreleased and toggled fields.
 
 ## fn mkbox
 `fn mkbox*(c: []element, vertical: bool): box`
