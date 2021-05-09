@@ -30,11 +30,13 @@ Time since game started. I recommend keeping track of time on your own.
 
 # constants
 
-## white = 0xffffffff
-## black = 0xff
-## red = 0xff0000ff
-## green = 0x00ff00ff
-## blue = 0x0000ffff
-## yellow = 0xffff00ff
-## magenta = 0xff00ffff
-## cyan = 0x00ffffff
+```c
+white = 0xffffffff
+black = 0xff
+red = 0xff0000ff
+green = 0x00ff00ff
+blue = 0x0000ffff
+yellow = 0xffff00ff
+magenta = 0xff00ffff
+cyan = 0x00ffffff
+```
