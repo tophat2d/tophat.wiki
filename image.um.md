@@ -61,3 +61,8 @@ Draws image onto the screen the same way all `rawdraw.um` functions do (not acco
 `fn (i: ^img) validate*(): bool`
 
 Checks, if the image is loaded correctly. Returns false, if not.
+
+## fn fromdata
+`fn fromdata*(data: []uint32, w: int): img`
+
+Creates image from raw data. You need to pass it's width.
