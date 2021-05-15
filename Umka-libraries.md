@@ -10,3 +10,4 @@ This is a list of all usable umka libraries. Note: there are function and librar
 - [misc.um](https://github.com/marekmaskarinec/tophat/wiki/misc.um) - misc library
 - [raycast.um](https://github.com/marekmaskarinec/tophat/wiki/raycast.um) - raycast library
 - [ui.um](https://github.com/marekmaskarinec/tophat/wiki/ui.um) - ui framework
+- [vec.um](https://github.com/marekmaskarinec/tophat/wiki/vec.um) - 2d vector library
