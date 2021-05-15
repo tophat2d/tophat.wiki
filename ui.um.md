@@ -12,7 +12,7 @@ ui.main = mainbox
 // in loop
 
 ui.handle(cam.w, cam.h)
-
+```
 
 ## consts
 
@@ -23,6 +23,7 @@ ui.handle(cam.w, cam.h)
 `BOT` - used for text alignment ot bottom/right
 
 `CENTER` - used for image scaling. This will not resize it at all.
+
 `SCALE`  - used for image scaling. This will resize it, but not deform.
 
 ## type element
@@ -79,17 +80,17 @@ type button* = struct {
 	toggled: bool
 	pressed: bool
 	justpressed: bool
-	clickfunc: bool
+	justreleased: bool
 
 	padding, dimensions: rectangle.rect
 	span: int
 
-	onpress, onjustpress: fn()
+	onpress, onjustpress, onrelease: fn()
 	ontoggle: fn(toggled: bool)
 }
 ```
 
-Button element. You can either hook up callbacks or use the pressed, justpressed and toggled fields.
+Button element. You can either hook up callbacks or use the pressed, justpressed, justreleased and toggled fields.
 
 ## fn mkbox
 `fn mkbox*(c: []element, vertical: bool): box`
