@@ -16,6 +16,10 @@ Ray structure. You can make it by hand, but please use the `mk` function.
 
 Creates a ray on position `x, y` with lenght of `l` and rotation of `r` in degrees.
 
+## fn retrievecolldata
+`fn retrievecolldata*(): (int32, int32)`
+
+Returns, where the last collision happened.
 ## fn getcoll
 `fn (r: ^ray) getcoll*(s: []^entity.ent): int32`
 
