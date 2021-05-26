@@ -43,6 +43,6 @@ Function to make a new tilemap. You pass it csv string and an array of images to
 Draws the tilemap.
 
 ## fn getcoll
-`fn (t: ^tmap) getcoll*(e: entity.ent): (int, int, bool)`
+`fn (t: ^tmap) getcoll*(e: entity.ent, cx, cy, tx, tx: ^int32): (bool)`
 
-Check, if the tilemap collides with an entity. First two values are position of the tile, that collides. Third one is, if a collision happened. If collision didn't happen, first two values will be 0.
+Checks, if tilemap t collides with entity e. You also need to pass it 4 pointers. `cx` and `cy` are the position, where the collision happened (one of the vertices). `tx` and `ty` are the tile, on which it happened.
