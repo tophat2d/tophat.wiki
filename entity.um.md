@@ -35,3 +35,8 @@ Most basic sorts of animation. `t` is time in ms. It is recommended for looping 
 `fn retrievecolldata*(): (int32, int32)`
 
 Returns the position, where last collision occurred.
+
+## fn ysort
+`fn ysort*(ents: ^[]entity.ent)`
+
+Runs a ysort on array of entities.
