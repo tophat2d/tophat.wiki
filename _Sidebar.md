@@ -1,0 +1,1 @@
+The wiki is deprecated and can contain outdated/wrong information. Please refer to the new docs found in the `doc` folder.
