@@ -1,6 +1,19 @@
-Library containing miscelanious functions.
+# misc.um
 
-## fn rotatepoint
-`fn rotatepoint*(x, y, cx, cy, rot: in32): (int32, int32)`
+```
+ Misc functions.
+```
 
-Rotates point x, y around point cx, cy with rotation of `rot` in degrees.
+## fn readall*
+`fn readall*(path: str): str {`
+
+Reads file content into a string.
+
+
+## fn stepify*
+`fn stepify*(val, step: th.fu): th.fu {`
+
+Snaps a value to step.
+
+
+

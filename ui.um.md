@@ -1,114 +1,115 @@
-A simple ui framework.
+# ui.um
 
-
-## usage
-
-```go
-// start of the program
-mainbox := ui.mkbox([]ui.element{ui.mklabel("Hello World", 1, 0xff)}, false)
-
-ui.main = mainbox
-
-// in loop
-
-ui.handle(cam.w, cam.h)
+```
 ```
 
-## consts
-
-`TOP` - used for text alignment to top/left
-
-`MID` - used for text alignment to middle
-
-`BOT` - used for text alignment ot bottom/right
-
-`CENTER` - used for image scaling. This will not resize it at all.
-
-`SCALE`  - used for image scaling. This will resize it, but not deform.
-
-## type element
+## struct Theme*
 ```go
-type element* = interface {
-	draw()
-	calculate()
-	handle()
-	gspan(): ^int
-	gpadding(): ^rectangle.rect
-	gdimensions(): ^rectangle.rect
+type Theme* = struct {
+	fg, bg: uint32
+
+	borderColor: uint32
+	borderSize: th.fu
 }
 ```
 
-Element interface. Element is the main element of ui.
 
-## type box
+
+## struct Generic*
 ```go
-type box* = struct {
-	children: []element // children in the box
-	padding, dimensions: rectangle.rect
-	span: int
-	vertical: bool // switch between vbox and hbox
+type Generic* = struct {
+	r: rect.Rect
+	gridPos: th.Vf2
+	gridSpan: th.Vf2
+	theme: Theme
 
-	image: image.img // background image
-	imagemode: int // image mode. see constants
-	imgs: int
-	imgx, imgy: int
-}
-```
-
-Box element. It organizes other elements. You can even nest them.
-
-## type label
-```go
-type label* = struct {
-	text: str
-	textsize: real
-	textcolor: uint32
-	valign: int
-	halign: int
-	bgcolor: uint32
-	padding, dimensions: rectangle.rect
-	span: int
-}
-```
-
-Label element. Self explanatory.
-
-## type button
-```go
-type button* = struct {
-	label: label
-	toggled: bool
+	ctx: interface{}
+	onEvent: fn(eventType: th.uu, ctx: interface{})
 	pressed: bool
-	justpressed: bool
-	justreleased: bool
-
-	padding, dimensions: rectangle.rect
-	span: int
-
-	onpress, onjustpress, onrelease: fn()
-	ontoggle: fn(toggled: bool)
+	selected: bool
 }
 ```
 
-Button element. You can either hook up callbacks or use the pressed, justpressed, justreleased and toggled fields.
+A structure all elements have to contain. t can be set manually by the user,
+s being the dimensions, or it can be set by another elements. onEvent is an
+event callback. It will pass whatever is set in the ctx field.
+Event types:
+eventUnknown
+eventHover
+eventPress
+eventJustPress
+eventRelease
 
-## fn mkbox
-`fn mkbox*(c: []element, vertical: bool): box`
 
-Makes a box.
+## interface Element*
+```go
+type Element* = interface {
+	handle()
+	draw()
+	get(): ^Generic
+}
+```
 
-## fn mklabel
-`fn mklabel*(text: str, textsize: real, textcolor: uint32): label`
+An interface every ui element has to implements.
 
-Makes a label.
 
-## fn mkbutton
-`fn mkbutton*(l: label): button`
+## interface TextRenderer*
+```go
+type TextRenderer* = interface {
+	draw(text: str, pos: th.Vf2, color: uint32, scale: th.fu = 1.0)
+	measure(text: str): th.Vf2
+}
+```
 
-Makes a button.
+Interface used anywhere, where text is rendered.
 
-## fn handle
-`fn handle*(w, h: int32)`
 
-Handles ui. Pass w and h of the camera.
+## struct PixelFont*
+```go
+type PixelFont* = struct { }```
+
+Bindings around canvas's font rendering functions to make them usable
+with the TextRenderer interface.
+
+
+## fn draw*
+`fn (pf: ^PixelFont) draw*(text: str, pos: th.Vf2, color: uint32, scale: th.fu = 1.0) {`
+
+
+
+## fn measure*
+`fn (pf: ^PixelFont) measure*(text: str): th.Vf2 {`
+
+
+
+## fn mkGeneric*
+`fn mkGeneric*(): Generic {`
+
+
+
+## fn grid*
+`fn (g: ^Generic) grid*(x, y: th.uu): ^Generic {`
+
+Functions that sets the grid pos of a Generic
+
+
+## fn span*
+`fn (g: ^Generic) span*(x, y: th.uu): ^Generic {`
+
+Function setting the grid span of a Generic
+
+
+## fn handle*
+`fn (g: ^Generic) handle*() {`
+
+Generic's handle function. It checks for events. If you create your own
+ui element and want to have more control over how events are fired, you
+don't have to use it.
+
+
+## fn drawBorder*
+`fn drawBorder*(p, d: th.Vf2, t: Theme) {`
+
+
+
 

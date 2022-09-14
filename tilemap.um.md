@@ -1,48 +1,60 @@
-Tilemap library. Tilemaps are efficient way of drawing and getting collisions for a big tile based world. They are also easy to create (tilemap editor maybe coming).
+# tilemap.um
 
-## creating tilemap
-
-Tilemaps are parsed from a csv string. Here is an example
-
-```json
-tophat tilemap,x position,y position,cell size,scaling option
-true,false // this line specifies, what tiles have colision
-0,1,1,0 // the data itself. The number means, which image from the ones you pass it will draw. 0 means, that it won't draw anything. Because of that, you have to increment indexes by one.
-2,2,2,2
-2,2,2,2
-0,1,1,0
+```
+ Tilemaps allow for easy level construction and fast collisions. You can even
+ use them for some games instead of entities (tetris comes to mind)
 ```
 
-Note, that we don't specify any images. They are passed as an array when initializing.
-
-## fn tmap
-
-Tilemap type. Don't create by hand.
-
+## struct Tilemap*
 ```go
-type tmap* = struct {
-	tiles: []image.img // array of all images
-	x: int // x position
-	y: int // y position
-	w: int // width
-	cells: []int32 // actual content of the tilemap
-	collmask: []bool // collision mask.
-	cellsize: int // size of one cell in px
-	scaletype: int // scale type. 0: stretch, 1: topleft
+type Tilemap* = struct {
+	atlas: atlas.Atlas
+	pos: th.Vf2
+	w: th.uu // width of tilemap
+	cells: []th.uu // all cells (this will draw the tile in tiles with number in cells - 1)
+	collMask: []bool // if true, the tile collides
+	scale: th.fu
 }
 ```
 
-## fn mk
-`fn mk*(inp: str, images: []image.img): tmap`
+Tilemap struct
 
-Function to make a new tilemap. You pass it csv string and an array of images to be used.
 
-## fn draw
-`fn (t: ^tmap) draw*(cam: rectangle.rect)`
+## fn mk*
+`fn mk*(cells: []th.uu, w: th.uu, at: atlas.Atlas, scale: th.fu = 1): Tilemap {`
+
+
+
+## fn edit*
+`fn (t: ^Tilemap) edit*(x, y, tile: int) {`
+
+Sets tile at [x, y] to tile.
+
+
+## fn draw*
+`fn (t: ^Tilemap) draw*(cam: rect.Rect) {`
 
 Draws the tilemap.
 
-## fn getcoll
-`fn (t: ^tmap) getcoll*(e: entity.ent, cx, cy, tx, tx: ^int32): (bool)`
 
-Checks, if tilemap t collides with entity e. You also need to pass it 4 pointers. `cx` and `cy` are the position, where the collision happened (one of the vertices). `tx` and `ty` are the tile, on which it happened.
+## fn getColl*
+`fn (t: ^Tilemap) getColl*(e: ent.Ent, vert: ^th.uu, pos: ^th.Vf2): bool {`
+
+Checks, if t collides with e.
+pos is the tile index where the collision happened
+vert is which index collided
+You need to pass a valid pointer (TODO)
+
+
+## fn autotile*
+`fn (t: ^Tilemap) autotile*(src, tileCfg: []th.uu, tile: th.uu) {`
+
+Autotile turns all `tile` tiles in `src` into tiles in `tileCfg`, so they
+follow up correctly. `tileCfg` is an array of 16 tiles. They are placed in
+a way where OR of all the places where the tile continues (top, right bot,
+right). The constants for them are defined in this file. Example:
+tileCfg[top | bot] = 21
+top | bot would look something like this: |
+
+
+
