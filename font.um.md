@@ -6,7 +6,8 @@
 
 ## struct Font*
 ```go
-type Font* = struct { _: ^struct{} }```
+type Font* = struct { _: ^struct{} }
+```
 
 
 

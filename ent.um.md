@@ -15,6 +15,7 @@ type Ent* = struct {
 	// used as a color of the rect and a color filter for the image
 	c: uint32
 }
+
 ```
 
 Entity is the main game object. It features drawing and collisions.
@@ -29,6 +30,7 @@ type Coll* = struct {
 	index: th.uu
 	pos: th.Vf2
 }
+
 ```
 
 Value returned by get coll. It contains a position where the collision

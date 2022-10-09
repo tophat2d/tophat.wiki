@@ -10,6 +10,7 @@ type Atlas* = struct {
 	cs: th.Vf2 // size of a cell in pixels
 	dm: th.Vf2 // amount of cells in image
 }
+
 ```
 
 Atlas is an image containing tiles in a square grid.

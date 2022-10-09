@@ -8,6 +8,7 @@
 type Rect* = struct {
 	x, y, w, h: th.fu
 }
+
 ```
 
 A set of points representing a rectangle.

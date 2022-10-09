@@ -13,6 +13,7 @@ type Label* = struct {
 	wrapping: bool
 	scale: th.fu
 }
+
 ```
 
 An element containing a TextRenderer. The text renderer supports

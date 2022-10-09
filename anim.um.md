@@ -20,6 +20,7 @@ type Anim* = struct {
 
 	frame: int
 }
+
 ```
 
 Anim is able to animate an array of images. As opposed to ent.Ent.animate,

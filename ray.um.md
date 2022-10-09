@@ -11,6 +11,7 @@ type Ray* = struct {
 	l: th.fu // length
 	r: th.fu // rotation
 }
+
 ```
 
 Ray type.

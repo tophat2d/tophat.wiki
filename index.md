@@ -15,7 +15,6 @@
 * [input](input.um.md)
 * [label](label.um.md)
 * [lerp](lerp.um.md)
-* [light](light.um.md)
 * [misc](misc.um.md)
 * [particles](particles.um.md)
 * [ray](ray.um.md)

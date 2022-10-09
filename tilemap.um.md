@@ -15,6 +15,7 @@ type Tilemap* = struct {
 	collMask: []bool // if true, the tile collides
 	scale: th.fu
 }
+
 ```
 
 Tilemap struct

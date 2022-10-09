@@ -7,19 +7,22 @@
 
 ## struct Any*
 ```go
-type Any* = interface{}```
+type Any* = interface{}
+```
 
 
 
 ## struct Callback*
 ```go
-type Callback* = fn(ctx: Any) ```
+type Callback* = fn(ctx: Any) 
+```
 
 
 
 ## struct Signal*
 ```go
-type Signal* = []Callback```
+type Signal* = []Callback
+```
 
 
 

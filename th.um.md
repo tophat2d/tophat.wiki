@@ -8,21 +8,24 @@
 
 ## struct fu*
 ```go
-type fu* = real32```
+type fu* = real32
+```
 
 standard type for real values
 
 
 ## struct iu*
 ```go
-type iu* = int32```
+type iu* = int32
+```
 
 standard type for integer values
 
 
 ## struct uu*
 ```go
-type uu* = uint32```
+type uu* = uint32
+```
 
 standard type for unsigned values
 
@@ -32,6 +35,7 @@ standard type for unsigned values
 type Vf2* = struct {
 	x, y: fu
 }
+
 ```
 
 vector 2
@@ -171,6 +175,7 @@ type Transform* = struct {
 	o: Vf2 // origin
 	r: fu  // rotation
 }
+
 ```
 
 Struct defining transformation. Used for example by entities.
@@ -196,7 +201,8 @@ This allows conversion from a relative to an absolute vf2.
 
 ## struct Quad*
 ```go
-type Quad* = [4]th.Vf2```
+type Quad* = [4]th.Vf2
+```
 
 
 

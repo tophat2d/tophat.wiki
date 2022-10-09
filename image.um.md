@@ -5,7 +5,8 @@
 
 ## struct Image*
 ```go
-type Image* = struct{ _: ^struct{} }```
+type Image* = struct{ _: ^struct{} }
+```
 
 Represents a drawable image. It is an opaque structure.
 Images support a color filter. It is applied by multiplying the color
@@ -117,6 +118,20 @@ The new image doesn't have to be the same size as the old one.
 `fn (i: ^Image) getData*(): []uint32 {`
 
 Gets the image data.
+
+
+## fn makeRenderTarget*
+`fn (i: ^Image) makeRenderTarget*() {`
+
+Sets the image a the render target. This means stuff won't be drawn onto the
+screen, but into the image. In this mode, the scaling is always 1. An the
+resolution of the screen are the image's dimensions.
+
+
+## fn removeRenderTarget*
+`fn (i: ^Image) removeRenderTarget*(cam: rect.Rect) {`
+
+Returns to rendering onto the screen.
 
 
 

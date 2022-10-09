@@ -10,6 +10,7 @@ type Image* = struct {
 	image: image.Image
 	stretch: bool
 }
+
 ```
 
 An element containing an image

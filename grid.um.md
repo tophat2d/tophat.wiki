@@ -11,6 +11,7 @@ type Grid* = struct {
 	border: th.fu
 	elements: []ui.Element
 }
+
 ```
 
 A Grid container. The grid size is fixed, not dynamic like in Tk.

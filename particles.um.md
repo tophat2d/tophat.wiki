@@ -11,6 +11,7 @@ type Particle* = struct {
 	start_time: uint
 	seed: int32
 }
+
 ```
 
 Particle struct. You can tweak the start_time for godot-like explossivness.
@@ -45,6 +46,7 @@ type Emitter* = struct {
 	
 	particles: []Particle // list of particles
 }
+
 ```
 
 Emitter. This is where everything is configured.

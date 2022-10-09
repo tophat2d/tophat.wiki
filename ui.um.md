@@ -11,6 +11,7 @@ type Theme* = struct {
 	borderColor: uint32
 	borderSize: th.fu
 }
+
 ```
 
 
@@ -28,6 +29,7 @@ type Generic* = struct {
 	pressed: bool
 	selected: bool
 }
+
 ```
 
 A structure all elements have to contain. t can be set manually by the user,
@@ -48,6 +50,7 @@ type Element* = interface {
 	draw()
 	get(): ^Generic
 }
+
 ```
 
 An interface every ui element has to implements.
@@ -59,6 +62,7 @@ type TextRenderer* = interface {
 	draw(text: str, pos: th.Vf2, color: uint32, scale: th.fu = 1.0)
 	measure(text: str): th.Vf2
 }
+
 ```
 
 Interface used anywhere, where text is rendered.
@@ -66,7 +70,8 @@ Interface used anywhere, where text is rendered.
 
 ## struct PixelFont*
 ```go
-type PixelFont* = struct { }```
+type PixelFont* = struct { }
+```
 
 Bindings around canvas's font rendering functions to make them usable
 with the TextRenderer interface.

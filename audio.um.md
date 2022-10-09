@@ -11,6 +11,7 @@ type Sound* = struct {
 	volume: th.fu
 	path: str
 }
+
 ```
 
 A structure used to create playbacks.
@@ -31,6 +32,7 @@ type Playback* = struct{
 	// Sets the current PCM frame. Write only.
 	frame: int
 }
+
 ```
 
 Playback is a currently played instance of a sound.

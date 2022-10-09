@@ -6,7 +6,8 @@
 
 ## struct Any*
 ```go
-type Any* = interface{}```
+type Any* = interface{}
+```
 
 
 
@@ -20,6 +21,7 @@ type Item* = struct {
 	ctx: Any
 	callback: fn(ctx: Any)
 }
+
 ```
 
 Lerper queue item. It interpolates between start and end for the duration
@@ -35,7 +37,8 @@ Item's constructor
 
 ## struct Lerper*
 ```go
-type Lerper* = []Item```
+type Lerper* = []Item
+```
 
 Lerper is a queue of items. It will lerp the first one and if it ends
 and doesn't have swap enabled, it will dequeue it.
